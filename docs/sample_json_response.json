@@ -1,0 +1,31 @@
+{
+  "differentials": [
+    {
+      "diagnosis": "Akut gastroenteritis",
+      "probability": 0.44,
+      "rationale": "Kusma, ishal ve dehidratasyon bulguları ile uyumlu"
+    },
+    {
+      "diagnosis": "Pankreatit",
+      "probability": 0.26,
+      "rationale": "Karın ağrısı ve iştahsızlık eşlik ediyor"
+    }
+  ],
+  "recommended_tests": [
+    "CBC",
+    "Serum biyokimyası",
+    "Abdominal ultrason",
+    "fPL"
+  ],
+  "urgency": "High",
+  "treatment_approaches": [
+    "IV sıvı tedavisi",
+    "Antiemetik",
+    "Gastroprotektif yaklaşım"
+  ],
+  "literature_summary": "Erken sıvı tedavisi ve yakın elektrolit takibi, komplikasyon oranını azaltabilir.",
+  "red_flags": [
+    "Şiddetli dehidratasyon",
+    "Persistan kusma"
+  ]
+}
