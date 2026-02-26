@@ -28,13 +28,21 @@ Production-ready SaaS mimarisi için başlangıç paketi:
 - `prompts/clinical_assistant_prompt.md`: Prompt engineering yapısı
 - `docs/sample_json_response.json`: Structured yanıt örneği
 - `docs/ui_wireframe.md`: Arayüz yerleşim açıklaması
+- `docs/canlida_deneme.md`: Canlıya alma ve demo rehberi
 
-## Backend Çalıştırma
+## Hızlı Başlangıç (Docker)
+```bash
+cd infra
+docker compose up -d --build
+curl http://localhost:8000/api/v1/health
+```
+
+## Backend Local Çalıştırma
 ```bash
 cd backend
 python -m venv .venv
 source .venv/bin/activate
-pip install -e .[dev]
+pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
